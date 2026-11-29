@@ -30,5 +30,5 @@ def cap_above(values, limit):
 
 
 def celsius_to_fahrenheit(values):
-    arr = np.asarray(values, dtype=float)
+    arr = np.asarray(values, dtype=int)
     return (arr * 9 / 5 + 32).tolist()
