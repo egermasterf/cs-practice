@@ -53,3 +53,26 @@ for title, fragment in fragments:
     print(fragment)
     print("shape:", fragment.shape)
 
+changed_hours = hours.copy()
+changed_hours[2:5] = 99
+changed_hours[::2] = -1
+
+changed_matrix = matrix.copy()
+changed_matrix[1:2, :] = 0
+changed_matrix[:, -1:] = -1
+changed_matrix[1:4, 1:4] = 100
+
+print("\nЗадание 5")
+print("Изменённый hours:", changed_hours)
+print("Исходный hours:", hours)
+print("Изменённая матрица:\n", changed_matrix)
+print("Исходная матрица:\n", matrix)
+
+numbers = np.arange(12)
+table = numbers.reshape(3, 4)
+transposed = table.T
+
+print("\nЗадание 6")
+print("numbers.shape:", numbers.shape)
+print("table.shape:", table.shape)
+print("transposed.shape:", transposed.shape)
